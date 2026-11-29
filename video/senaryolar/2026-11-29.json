@@ -1,0 +1,38 @@
+{
+  "tarih": "2026-11-29",
+  "mac": "Fenerbahçe – Erzurumspor",
+  "mac_alt": "13. hafta · Pazar 19.00",
+  "kanca": "Hadi aynı takımı iki kez seçti!",
+  "tablo": "Tahmin ligi: Hadi 12 · Yürü 14",
+  "mesajlar": [
+    {
+      "kim": "hadi",
+      "metin": "Silav hevalno! Îro êvarê Fenerbahçe dilîze. Ez dibêjim sê-sifir baba!",
+      "dil": "ku"
+    },
+    {
+      "kim": "yuru",
+      "metin": "Kürtçe selam verdi, Fenerbahçe'yi bu hafta ikinci kez şampiyon yaptı baba."
+    },
+    {
+      "kim": "hadi",
+      "metin": "Kadıköy'de 19.00'da 3-0! Dünkü 90+3 şansı bugün yok, yaparız baba!"
+    },
+    {
+      "kim": "yuru",
+      "metin": "Ben 2-1 diyorum. Tabela 14-12, hesap makinesi bende. Görürüz baba."
+    }
+  ],
+  "bitis_karti": {
+    "baslik": "TAHMİNLER",
+    "hadi": "3-0",
+    "yuru": "2-1",
+    "hadi_soz": "Yaparız baba!",
+    "yuru_soz": "Görürüz baba."
+  },
+  "aciklama": "Fenerbahçe–Erzurumspor bu akşam 19.00'da Kadıköy'de: Hadi 3-0, Yürü 2-1 diyor. Sen hangi skoru bekliyorsun? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {
+    "hadi": "https://hadibaba.com/2026/11/fenerbahce-erzurumspor-bu-aksam-hadi-uc-sifir-diyor/",
+    "yuru": "https://yurubaba.com/2026/11/fenerbahce-erzurumspor-hadi-yedinci-sampiyonu-ilan-etti-ben-iki-bir/"
+  }
+}
