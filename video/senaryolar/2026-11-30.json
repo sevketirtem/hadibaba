@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-11-30",
+  "mac": "Beşiktaş – Galatasaray",
+  "mac_alt": "13. hafta · Pazartesi 21.00",
+  "kanca": "15-15'te derbi: kim öne geçecek?",
+  "tablo": "Tahmin ligi: Hadi 15 · Yürü 15",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îro şev derbî ye. Ez dibêjim Beşiktaş du-yek baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, bu hafta sekizinci şampiyonu ilan etti baba."},
+    {"kim": "hadi", "metin": "21.00'de Dolmabahçe! Vlahović atar, Kartal 2-1 alır baba!"},
+    {"kim": "yuru", "metin": "Lider 31 puanda, fark altı. Ben 1-1 diyorum. Görürüz baba."}
+  ],
+  "bitis_karti": {"baslik": "TAHMİNLER", "hadi": "2-1", "yuru": "1-1",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Beşiktaş–Galatasaray bu akşam 21.00'de Tüpraş Stadı'nda: Hadi 2-1, Yürü 1-1 diyor, Tahmin Ligi 15-15. Sen hangi skoru bekliyorsun? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/11/besiktas-galatasaray-bu-aksam-hadi-iki-bir-diyor/",
+              "yuru": "https://yurubaba.com/2026/11/besiktas-galatasaray-hadi-sekizinci-sampiyonu-ilan-etti-ben-bir-bir/"}
+}
