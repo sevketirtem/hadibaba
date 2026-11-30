@@ -50,6 +50,9 @@ jobs:
       # Skor API'sinden verileri çeker, maç sayfalarını üretir (scripts/veri_cek.py); hata derlemeyi durdurmaz
       - name: Verileri çek
         run: python3 scripts/veri_cek.py
+      # API-Football aboneliği bitti (25 Kasım): puan durumu ve haftanın maçları kendi-veri/sonuclar.csv'den hesaplanır (scripts/kendi_veri.py); veri_cek'in yazdığını ezer
+      - name: Kendi veriden puan durumu ve maçlar
+        run: python3 scripts/kendi_veri.py
       # Yeni yazılara Gemini ile karakter sahnesi (scripts/kart_sahne.py); hata derlemeyi durdurmaz
       - name: Kart sahnesi (Gemini)
         env:

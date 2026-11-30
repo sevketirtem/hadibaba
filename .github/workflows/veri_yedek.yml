@@ -5,8 +5,9 @@ name: Veri yedeği
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "23 4 * * *"
+  # Abonelik 25 Kasım'da bitti; günlük çalışma kapatıldı (API'ye erişemeyip her gün hata veriyordu). Elle çalıştırılabilir.
+  # schedule:
+  #   - cron: "23 4 * * *"
 
 permissions:
   contents: write
