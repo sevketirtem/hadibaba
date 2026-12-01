@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-01",
+  "mac": "Zirvede bir puan",
+  "mac_alt": "13. hafta bitti · Galatasaray 32, Trabzonspor 31",
+  "kanca": "Dokuzuncu şampiyon yine Trabzon!",
+  "tablo": "Tahmin ligi: Hadi 15 · Yürü 18",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Trabzon heşt car li pey hev bi ser ket, ez pir kêfxweş im baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, Trabzon'u yine şampiyon yaptı. Dokuzuncu ilan baba."},
+    {"kim": "hadi", "metin": "Lider 32, Fırtına 31! Fark bir puan, Aralık bizim, alırız baba!"},
+    {"kim": "yuru", "metin": "Tahmin Ligi'nde 18-15 öndeyim. Mayıs'ta şampiyon olunur, sakin ol baba."}
+  ],
+  "bitis_karti": {"baslik": "KİM HAKLI?", "hadi": "HADİ", "yuru": "YÜRÜ",
+                  "soru": "SEN KİMDEN YANASIN?", "alt": "Yoruma yaz"},
+  "aciklama": "Zirvede fark bir puan: Galatasaray 32, Trabzonspor 31. Hadi Fırtına'yı yine şampiyon ilan etti, Yürü takvimi gösteriyor. Sen kimden yanasın? Tu çi dibêjî?",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/yuruye-cevap-18-15-aralik-benim-firtina-bir-puan-geride/",
+              "yuru": "https://yurubaba.com/2026/12/hadiye-cevap-dokuzuncu-sampiyon-yine-trabzon/"}
+}
