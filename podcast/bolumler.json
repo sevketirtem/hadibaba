@@ -490,5 +490,20 @@
   "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-01/hadi-vs-yuru-2026-12-01.mp4",
   "boyut": 6712049,
   "sure": 280
+ },
+ {
+  "tarih": "2026-12-02",
+  "no": 34,
+  "baslik": "Kupa gecesi Diyarbakır'da: Hadi 3-0, Yürü 2-0, onuncu şampiyon ilanı",
+  "aciklama": "Ziraat Türkiye Kupası 4. turda Amedspor bu akşam Karşıyaka'yı ağırlıyor. Hadi kupada da şampiyon ilan etti, Yürü dünün sonuçlarını rakamla anlatıyor.",
+  "yazilar": {
+   "hadi": "https://hadibaba.com/2026/12/amedspor-karsiyaka-kupa-gecesi-hadi-uc-sifir-diyor/",
+   "yuru": "https://yurubaba.com/2026/12/amedspor-karsiyaka-hadi-onuncu-sampiyonu-ilan-etti-ben-iki-sifir/"
+  },
+  "yayin": "2026-12-02T05:49:56+00:00",
+  "ses_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-02/hadi-vs-yuru-2026-12-02.mp3",
+  "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-02/hadi-vs-yuru-2026-12-02.mp4",
+  "boyut": 6556568,
+  "sure": 273
  }
 ]
