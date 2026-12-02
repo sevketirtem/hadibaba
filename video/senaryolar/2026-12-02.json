@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-02",
+  "mac": "Amedspor – Karşıyaka",
+  "mac_alt": "Ziraat Türkiye Kupası 4. tur · Çarşamba 20.30",
+  "kanca": "Hadi kupada da şampiyon ilan etti!",
+  "tablo": "Tahmin ligi: Hadi 15 · Yürü 18",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav Amedî! Îşev kupa li Amedê ye, ez dibêjim sê-sifir baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, 3-0 dedi. Ben 2-0 diyorum, kupada kadro döner baba."},
+    {"kim": "hadi", "metin": "Rize, Antep, Alanya, Konya tur atladı! Kupa şampiyonu Amed, alırız baba!"},
+    {"kim": "yuru", "metin": "Onuncu şampiyon ilanı. Final 29 Mayıs'ta, Aralık'ta kupa kalkmaz baba."}
+  ],
+  "bitis_karti": {"baslik": "KUPA TAHMİNİ", "hadi": "3-0", "yuru": "2-0",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Kupa gecesi Diyarbakır'da: Amedspor bu akşam 20.30'da Karşıyaka'yı ağırlıyor. Hadi 3-0, Yürü 2-0 diyor; senin skorun ne? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/amedspor-karsiyaka-kupa-gecesi-hadi-uc-sifir-diyor/",
+              "yuru": "https://yurubaba.com/2026/12/amedspor-karsiyaka-hadi-onuncu-sampiyonu-ilan-etti-ben-iki-sifir/"}
+}
