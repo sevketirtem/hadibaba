@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-03",
+  "mac": "Ankaragücü – Gençlerbirliği",
+  "mac_alt": "Ziraat Türkiye Kupası 4. tur · Perşembe 18.00",
+  "kanca": "Ankara derbisi 16 yıl sonra kupada!",
+  "tablo": "Tahmin ligi: Hadi 15 · Yürü 18",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îro li Enqereyê derbî heye, ez dibêjim du-du baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, 2-2 ve penaltı dedi. Ben 0-1 diyorum, 90 dakika yeter baba."},
+    {"kim": "hadi", "metin": "16 yıl sonra kupada Ankara derbisi! Akşam 18.00'de Eryaman titrer baba!"},
+    {"kim": "yuru", "metin": "Süper Lig ekipleri kupada 9 maçta 29 gol attı. Rakam bende, heyecan sende baba."}
+  ],
+  "bitis_karti": {"baslik": "KUPA TAHMİNİ", "hadi": "2-2", "yuru": "0-1",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Başkent derbisi 16 yıl sonra kupada: Ankaragücü–Gençlerbirliği bu akşam 18.00'de. Hadi 2-2 ve penaltı, Yürü 0-1 diyor; senin skorun ne? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/ankaragucu-genclerbirligi-kupa-derbisi-hadi-iki-iki-diyor/",
+              "yuru": "https://yurubaba.com/2026/12/ankaragucu-genclerbirligi-hadi-iki-iki-dedi-ben-sifir-bir/"}
+}
