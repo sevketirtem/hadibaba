@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-04",
+  "mac": "Galatasaray – Rizespor",
+  "mac_alt": "14. hafta · Cuma 20.00",
+  "kanca": "Hadi lideri devirmeye geldi!",
+  "tablo": "Tahmin ligi: Hadi 15 · Yürü 18",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îşev Rize bi ser dikeve, ez dibêjim yek-du baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, Rize kazanır dedi. Lider evinde 7 maçtır yenilmedi baba."},
+    {"kim": "hadi", "metin": "Rize üst üste üç maç kazandı, bu akşam lideri de yener! Görürsün baba!"},
+    {"kim": "yuru", "metin": "Galatasaray 2-1. Senin 1-2'nin tersi, ama kopya değil. Sakin ol baba."}
+  ],
+  "bitis_karti": {"baslik": "TAHMİNLER", "hadi": "1-2", "yuru": "2-1",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Lider Galatasaray bu akşam 20.00'de Rizespor'u ağırlıyor: Hadi deplasmana 1-2, Yürü ev sahibine 2-1 diyor. Senin skorun ne? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/galatasaray-rizespor-bu-aksam-hadi-rize-iki-bir-diyor/",
+              "yuru": "https://yurubaba.com/2026/12/galatasaray-rizespor-hadi-deplasmana-bir-iki-dedi-ben-iki-bir/"}
+}
