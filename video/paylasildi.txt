@@ -549,3 +549,12 @@ aytis-6 youtube
 2026-12-03 threads
 2026-12-03 tiktok
 2026-12-03 youtube
+2026-12-04 telegram@hadibabacom
+2026-12-04 telegram@yurubaba
+2026-12-04 facebook
+2026-12-04 instagram
+2026-12-04 facebook-story
+2026-12-04 instagram-story
+2026-12-04 threads
+2026-12-04 tiktok
+2026-12-04 youtube
