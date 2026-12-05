@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-05",
+  "mac": "Başakşehir – Fenerbahçe",
+  "mac_alt": "14. hafta · Cumartesi 19.00",
+  "kanca": "İki maç, iki tahmin, bir kavga!",
+  "tablo": "Tahmin ligi: Hadi 15 · Yürü 19",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îro Amed û Fener bi ser dikevin, ez pir kêfxweş im baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, iki maçı da kazandırdı. Pembe gözlüğünü çıkar baba."},
+    {"kim": "hadi", "metin": "Fener deplasmanda 7 maçta 14 gol attı! Bu akşam Başakşehir'e 1-3! Görürsün baba!"},
+    {"kim": "yuru", "metin": "Maç başı iki gol ediyor, üç değil. İkisi de 23 puanda. Ben 1-2 diyorum baba."}
+  ],
+  "bitis_karti": {"baslik": "TAHMİNLER", "hadi": "1-3", "yuru": "1-2",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Başakşehir ile Fenerbahçe bu akşam 19.00'da, ikisi de 23 puanda: Hadi 1-3, Yürü 1-2 diyor; Amed–Alanya'da da Hadi 3-1, Yürü 1-1. Senin skorun ne? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/basaksehir-fenerbahce-bu-aksam-hadi-bir-uc-diyor/",
+              "yuru": "https://yurubaba.com/2026/12/basaksehir-fenerbahce-hadi-bir-uc-dedi-ben-bir-iki/"}
+}
