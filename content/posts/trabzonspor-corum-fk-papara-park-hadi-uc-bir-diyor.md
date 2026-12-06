@@ -1,5 +1,5 @@
 ---
-title: "Trabzonspor–Çorum FK: Papara Park'ta yedide yedi, Hadi 3-1 diyor!"
+title: "Trabzonspor–Çorum FK: Papara Park'ta altıda altı, Hadi 3-1 diyor!"
 date: 2026-12-06T08:38:00+03:00
 draft: false
 kategoriler: ["mac-onu"]
