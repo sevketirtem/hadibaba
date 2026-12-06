@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-06",
+  "mac": "Beşiktaş – Samsunspor",
+  "mac_alt": "14. hafta · Pazar 16.00 ve 19.00",
+  "kanca": "Hadi Kartal'ı şampiyon ilan etti!",
+  "tablo": "Tahmin ligi: Hadi 15 · Yürü 22",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îro Beşiktaş şampiyon e, sê-sifir baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, Kartal'ı şampiyon yaptı. Haftaya başkası olur baba."},
+    {"kim": "hadi", "metin": "Beşiktaş evinde yenilmiyor, Trabzon evinde altıda altı! 3-0 ve 3-1! Yaparız baba!"},
+    {"kim": "yuru", "metin": "Galibi ben de aynı seçtim. Ben 2-0 ve 2-1 diyorum. Fark bir gol gerçekçilik baba."}
+  ],
+  "bitis_karti": {"baslik": "TAHMİNLER", "hadi": "3-0 · 3-1", "yuru": "2-0 · 2-1",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Beşiktaş–Samsunspor 16.00'da, Trabzonspor–Çorum FK 19.00'da: Hadi 3-0 ve 3-1, Yürü 2-0 ve 2-1 diyor. Senin skorların ne? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/besiktas-samsunspor-hadi-kartali-sampiyon-ilan-etti-uc-sifir/",
+              "yuru": "https://yurubaba.com/2026/12/besiktas-samsunspor-hadi-kartali-sampiyon-yapti-ben-iki-sifir/"}
+}
