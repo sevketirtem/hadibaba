@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-07",
+  "mac": "Kasımpaşa – Göztepe",
+  "mac_alt": "14. hafta · Pazartesi 20.00",
+  "kanca": "Hadi rekoru maçtan önce kutladı!",
+  "tablo": "Tahmin ligi: Hadi 17 · Yürü 24",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îro Goztepe rekorê dişkîne, yek-du baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, maçtan önce rekoru kırdı. Sakin ol baba."},
+    {"kim": "hadi", "metin": "Deplasmanda dörtte dört! 60 yıllık rekor bu akşam! Kasımpaşa 1-2 Göztepe! Yaparız baba!"},
+    {"kim": "yuru", "metin": "Kasımpaşa'nın beş beraberliği var, Göztepe evde kazanamadı. Ben 1-1. Görürüz baba."}
+  ],
+  "bitis_karti": {"baslik": "TAHMİNLER", "hadi": "1-2", "yuru": "1-1",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Kasımpaşa–Göztepe bu akşam 20.00'de: Göztepe deplasmanda 5'te 5 arıyor. Hadi 1-2, Yürü 1-1 diyor; senin skorun ne? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/kasimpasa-goztepe-goz-goz-rekor-pesinde-hadi-bir-iki-diyor/",
+              "yuru": "https://yurubaba.com/2026/12/kasimpasa-goztepe-hadi-rekor-dedi-ben-bir-bir/"}
+}
