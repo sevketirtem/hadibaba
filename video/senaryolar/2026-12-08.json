@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-08",
+  "mac": "AEK – Galatasaray",
+  "mac_alt": "Şampiyonlar Ligi 6. hafta · Salı 23.00",
+  "kanca": "Atina'da kim haklı çıkacak?",
+  "tablo": "Tahmin ligi: Hadi 17 · Yürü 27",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îşev Galatasaray li Atînayê dilîze, sê gol baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, üç golü maçtan önce attı. Osimhen de Leao da yok. Sakin ol baba."},
+    {"kim": "hadi", "metin": "AEK beş maçta dört kez yenildi! Atina'nın şampiyonu Galatasaray, 0-3! Yaparız baba!"},
+    {"kim": "yuru", "metin": "Son Avrupa galibiyeti 1-0'dı. Ben 1-2 diyorum, tablo 27-17. Görürüz baba."}
+  ],
+  "bitis_karti": {"baslik": "TAHMİNLER", "hadi": "0-3", "yuru": "1-2",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "AEK–Galatasaray bu gece 23.00'te Atina'da: Hadi 0-3, Yürü 1-2 diyor. Senin skor tahminin ne?",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/aek-galatasaray-atina-gecesi-hadi-sifir-uc-diyor/",
+              "yuru": "https://yurubaba.com/2026/12/aek-galatasaray-hadi-sifir-uc-dedi-ben-bir-iki/"}
+}
