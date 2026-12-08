@@ -580,5 +580,20 @@
   "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-07/hadi-vs-yuru-2026-12-07.mp4",
   "boyut": 6145923,
   "sure": 256
+ },
+ {
+  "tarih": "2026-12-08",
+  "no": 40,
+  "baslik": "Yürü 1-1'i tam bildi, şimdi Atina: AEK–Galatasaray bu gece",
+  "aciklama": "Yürü dün akşam Kasımpaşa–Göztepe'yi 1-1 bildi, Tahmin Ligi'nde fark ona çıktı. Bu gece 23.00'te AEK–Galatasaray: Hadi 0-3, Yürü 1-2 diyor.",
+  "yazilar": {
+   "hadi": "https://hadibaba.com/2026/12/aek-galatasaray-atina-gecesi-hadi-sifir-uc-diyor/",
+   "yuru": "https://yurubaba.com/2026/12/aek-galatasaray-hadi-sifir-uc-dedi-ben-bir-iki/"
+  },
+  "yayin": "2026-12-08T05:51:34+00:00",
+  "ses_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-08/hadi-vs-yuru-2026-12-08.mp3",
+  "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-08/hadi-vs-yuru-2026-12-08.mp4",
+  "boyut": 7279429,
+  "sure": 303
  }
 ]
