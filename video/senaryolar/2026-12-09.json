@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-09",
+  "mac": "LASK – Fenerbahçe",
+  "mac_alt": "Şampiyonlar Ligi 6. hafta · Çarşamba 23.00",
+  "kanca": "Hadi dördüncü şampiyonu ilan etti!",
+  "tablo": "Tahmin ligi: Hadi 18 · Yürü 28",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îşev Fenerbahçe li Linzê dilîze, sê gol baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, maçtan önce üç gol attı. Asensio yok, LASK evinde. Sakin ol baba."},
+    {"kim": "hadi", "metin": "LASK 6 puanla 21. sırada! Linz'in şampiyonu Fenerbahçe, 1-3! Yaparız baba!"},
+    {"kim": "yuru", "metin": "Dört günde dört şampiyon. Ben 1-1 diyorum, tablo 28-18. Görürüz baba."}
+  ],
+  "bitis_karti": {"baslik": "TAHMİNLER", "hadi": "1-3", "yuru": "1-1",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "LASK–Fenerbahçe bu akşam 23.00'te Linz'de: Hadi 1-3, Yürü 1-1 diyor. Senin skor tahminin ne?",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/lask-fenerbahce-linz-gecesi-hadi-bir-uc-diyor/",
+              "yuru": "https://yurubaba.com/2026/12/lask-fenerbahce-hadi-bir-uc-dedi-ben-bir-bir/"}
+}
