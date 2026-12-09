@@ -620,3 +620,12 @@ aytis-7 facebook-story
 aytis-7 instagram-story
 aytis-7 threads
 aytis-7 tiktok
+2026-12-09 telegram@hadibabacom
+2026-12-09 telegram@yurubaba
+2026-12-09 facebook
+2026-12-09 instagram
+2026-12-09 facebook-story
+2026-12-09 instagram-story
+2026-12-09 threads
+2026-12-09 tiktok
+2026-12-09 youtube
