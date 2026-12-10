@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-10",
+  "mac": "Çorum FK – Amedspor",
+  "mac_alt": "15. hafta · Cuma 20.00",
+  "kanca": "Hadi Cuma şampiyonunu seçti!",
+  "tablo": "Tahmin ligi: Hadi 18 · Yürü 29",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav Amedî! Sibê Amed li Çorumê dilîze, sifir-sê baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe üç gol attı. Amed altı deplasmanın hepsinde gol yedi. Sakin ol baba."},
+    {"kim": "hadi", "metin": "Çorum dört maçtır yeniliyor, iki maçtır golü yok! Amed 0-3! Yaparız baba!"},
+    {"kim": "yuru", "metin": "Gaziantep'te 1-2 tuttu, bozmam. Çorum 1-2 Amed. Tablo 29-18. Görürüz baba."}
+  ],
+  "bitis_karti": {"baslik": "TAHMİNLER", "hadi": "0-3", "yuru": "1-2",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Çorum FK–Amedspor yarın 20.00'de: Hadi 0-3, Yürü 1-2 diyor. Senin skor tahminin ne? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/corum-fk-amedspor-hadi-sifir-uc-diyor/",
+              "yuru": "https://yurubaba.com/2026/12/corum-fk-amedspor-hadi-sifir-uc-dedi-ben-bir-iki/"}
+}
