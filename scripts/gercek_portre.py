@@ -12,12 +12,12 @@ STIL = ("Photorealistic live-action cinematic portrait of a REAL human actor, sh
         "and fine wrinkles, warm low desert light, shallow depth of field, medium shot from the waist up, looking at the camera. "
         "The man is the live-action version of the cartoon character in the reference image: keep the same face shape, "
         "mustache, glasses and expression, but as a believable real person, NOT a cartoon, NOT an illustration. "
-        "He wears a worn, dusty, patched khaki-brown early twentieth-century infantry uniform and a battered helmet, "
+        "He wears a worn, dusty, patched khaki-brown early twentieth-century infantry uniform and a battered khaki wool field cap with a long neck flap (Ottoman-era kabalak style, no steel helmet), "
         "generic costume with no insignia, no badges, no flags, no emblems. Background: a sandy trench in an empty desert at dawn. "
         "No text, no letters, no numbers, no logos anywhere in the image.")
 KISI = {
     "hadi": "Hadi: cheerful, round-faced, slightly stocky man in his mid-forties with a thick black mustache and warm, "
-            "expressive, easily excitable eyes, a wide goofy half-smile.",
+            "expressive, easily excitable eyes, a wide goofy half-smile. He does NOT wear glasses.",
     "yuru": "Yuru: serious, lean man in his mid-fifties with rectangular glasses, grey at the temples, a black mustache, "
             "a flat deadpan mouth and a tired, unimpressed look.",
 }

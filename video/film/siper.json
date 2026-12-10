@@ -1,0 +1,79 @@
+{
+ "ad": "siper",
+ "stil": "Photorealistic live-action cinematic comedy, 35mm film look, natural skin texture, warm low desert light, shallow depth of field, subtle handheld camera. The characters are real human actors, never cartoons or illustrations.",
+ "sahneler": [
+  {
+   "ad": "s1",
+   "sure": 7,
+   "ana": "yuru",
+   "ek": "",
+   "istem": "Character reference: Yuru (the serious lean man with rectangular glasses, grey temples, black mustache and a flat deadpan mouth) as a real live-action actor, wearing a worn dusty patched early-twentieth-century khaki-brown infantry uniform and a battered khaki wool field cap with a neck flap and a battered helmet, sitting alone on a wooden crate in a sandy trench in a vast empty desert at dawn, wiping the dust off a rusty tin mug with his sleeve. A long-dead campfire beside him. He slowly turns his head to the camera, gives a long weary deadpan stare, and sighs. Only this one man in the frame, his face, glasses, mustache and uniform stay exactly the same throughout. Static medium shot. No speech, no text, no flags, no insignia, no music."
+  },
+  {
+   "ad": "s2",
+   "sure": 6.5,
+   "ana": "hadi",
+   "ek": "",
+   "istem": "Character reference: Hadi (the cheerful round-faced stocky man with a thick black mustache) as a real live-action actor, wearing a worn dusty patched early-twentieth-century khaki-brown infantry uniform and a battered khaki wool field cap with a neck flap, asleep on a pile of sandbags in a sandy desert trench with an old newspaper over his face. Behind him the trench wall is covered with thousands of chalk tally marks. He suddenly jerks awake, the newspaper falls, he looks at the wall of tally marks, then jumps to his feet, outraged, waving both arms and shouting with a wide open mouth. Only this one man in the frame, his face, mustache and uniform stay exactly the same throughout. Medium shot, subtle handheld camera. No speech, no text, no flags, no insignia, no music."
+  },
+  {
+   "ad": "s3",
+   "sure": 6,
+   "ana": "yuru",
+   "ek": "",
+   "istem": "Character reference: Yuru (the serious lean man with rectangular glasses, grey temples, black mustache and a flat deadpan mouth) as a real live-action actor, in a worn dusty patched khaki-brown early-twentieth-century infantry uniform and a battered khaki wool field cap with a neck flap, standing in a sandy desert trench, looking at the camera with a calm, tired, unimpressed expression. He slowly shakes his head once, raises one eyebrow, and lowers his gaze. Only this one man in the frame, his face, glasses, mustache and uniform stay exactly the same throughout. Static close medium shot. No speech, no text, no flags, no insignia, no music."
+  },
+  {
+   "ad": "s4",
+   "sure": 6,
+   "ana": "hadi",
+   "ek": "",
+   "istem": "Character reference: Hadi (the cheerful round-faced stocky man with a thick black mustache) as a real live-action actor, in a worn dusty patched khaki-brown early-twentieth-century infantry uniform and a battered khaki wool field cap with a neck flap, pacing furiously back and forth in a sandy desert trench, then kicking a sandbag, grabbing his own mustache in frustration and shouting with his fists clenched. Comedic, over-the-top anger. Only this one man in the frame, his face, mustache and uniform stay exactly the same throughout. Medium shot, subtle handheld camera. No speech, no text, no flags, no insignia, no music."
+  },
+  {
+   "ad": "s5",
+   "sure": 6,
+   "ana": "yuru",
+   "ek": "",
+   "istem": "Character reference: Yuru (the serious lean man with rectangular glasses, grey temples, black mustache and a flat deadpan mouth) as a real live-action actor, in a worn dusty patched khaki-brown early-twentieth-century infantry uniform and a battered khaki wool field cap with a neck flap, in the foreground of a sandy desert trench. Far behind him on a desert road a modern tourist coach pulls up and tourists in sun hats step out holding smartphones and cameras and start filming. He slowly turns his head toward the tourists, then back to the camera with a deadpan look. Only this one soldier in the foreground, his face, glasses, mustache and uniform stay exactly the same throughout. Static medium shot. No speech, no text, no flags, no insignia, no music."
+  },
+  {
+   "ad": "s6",
+   "sure": 7.5,
+   "ana": "hadi",
+   "ek": "",
+   "istem": "Character reference: Hadi (the cheerful round-faced stocky man with a thick black mustache) as a real live-action actor, in a worn dusty patched khaki-brown early-twentieth-century infantry uniform and a battered khaki wool field cap with a neck flap, climbing out of a sandy desert trench holding a wooden stick like a rifle, then charging with a battle cry across the sand toward a single lone cactus, stumbling comically. Dust flies, the camera tracks him from the side. Only this one man in the frame, his face, mustache and uniform stay exactly the same throughout. No speech, no text, no flags, no insignia, no music."
+  },
+  {
+   "ad": "s7",
+   "sure": 5.5,
+   "ana": "yuru",
+   "ek": "",
+   "istem": "Character reference: Yuru (the serious lean man with rectangular glasses, grey temples, black mustache and a flat deadpan mouth) as a real live-action actor, in a worn dusty patched khaki-brown early-twentieth-century infantry uniform and a battered khaki wool field cap with a neck flap, sitting on a wooden crate in a desert trench. He slowly slides a small empty rusty tin cup toward the camera with two fingers and gives a deadpan look, palms then open as if asking for a tip. Faint applause from tourists far behind. Only this one man in the frame, his face, glasses, mustache and uniform stay exactly the same throughout. Static medium shot. No speech, no text, no flags, no insignia, no music."
+  }
+ ],
+ "replikler": {
+  "tr": [
+   {"kim": "yuru", "sahne": "s1", "bas": 1.5, "duygu": "sakin", "metin": "Sabah oldu. Yine kimse gelmedi."},
+   {"kim": "hadi", "sahne": "s2", "bas": 1.8, "duygu": "bagir", "metin": "Almanya yenilince biz neden yenik sayıldık lan?!"},
+   {"kim": "yuru", "sahne": "s3", "bas": 0.8, "duygu": "sakin", "metin": "Yüz sekiz yıl oldu Hadi. Bırak artık."},
+   {"kim": "hadi", "sahne": "s4", "bas": 0.8, "duygu": "bagir", "metin": "Ben bunu bir türlü kabullenemiyorum!"},
+   {"kim": "yuru", "sahne": "s5", "bas": 1.5, "duygu": "sakin", "metin": "Hadi... turistler geldi."},
+   {"kim": "hadi", "sahne": "s6", "bas": 1.0, "duygu": "bagir", "metin": "Bıraksalar biz daha hâlâ savaşırdık!"},
+   {"kim": "yuru", "sahne": "s7", "bas": 1.2, "duygu": "sakin", "metin": "Bahşiş bırakmayı unutmayın."}
+  ],
+  "en": [
+   {"kim": "yuru", "sahne": "s1", "bas": 1.5, "duygu": "sakin", "metin": "Morning already. Still nobody came."},
+   {"kim": "hadi", "sahne": "s2", "bas": 1.8, "duygu": "bagir", "metin": "When Germany lost, why were we counted as defeated, man?!"},
+   {"kim": "yuru", "sahne": "s3", "bas": 0.8, "duygu": "sakin", "metin": "It's been a hundred and eight years, Hadi. Let it go."},
+   {"kim": "hadi", "sahne": "s4", "bas": 0.8, "duygu": "bagir", "metin": "I just can't accept this!"},
+   {"kim": "yuru", "sahne": "s5", "bas": 1.5, "duygu": "sakin", "metin": "Hadi... the tourists are here."},
+   {"kim": "hadi", "sahne": "s6", "bas": 1.0, "duygu": "bagir", "metin": "If they'd let us, we'd still be fighting!"},
+   {"kim": "yuru", "sahne": "s7", "bas": 1.2, "duygu": "sakin", "metin": "Don't forget to tip."}
+  ]
+ },
+ "baslik": {
+  "tr": "Almanya yenilince biz neden yenik sayıldık? | Hadi vs Yürü komedi",
+  "en": "Why were we counted as defeated? | Hadi vs Yürü comedy"
+ }
+}
