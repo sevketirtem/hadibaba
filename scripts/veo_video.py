@@ -64,7 +64,7 @@ def vertex_veo(resim, cikti, istem):
         ornek["image"] = {"bytesBase64Encoded": veri, "mimeType": tip}
     oran = os.environ.get("VEO_ORAN", "16:9")
     coz = os.environ.get("VEO_COZUNURLUK", "720p")
-    param = {"aspectRatio": oran, "sampleCount": 1, "durationSeconds": 8, "generateAudio": False,
+    param = {"aspectRatio": oran, "sampleCount": 1, "durationSeconds": 8, "generateAudio": os.environ.get("VEO_SES") == "1",
              "resolution": "1080p" if coz == "1080p" else "720p", "personGeneration": "allow_all"}
     try:
         op = post(f"{taban}:predictLongRunning", {"instances": [ornek], "parameters": param})

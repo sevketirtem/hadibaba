@@ -1,0 +1,41 @@
+{
+ "ad": "siper2",
+ "ortak": "Photorealistic live-action cinematic comedy, 35mm film look, natural skin texture, warm low desert light, shallow depth of field. The men are real human actors, never cartoons. Real synchronized dialogue: the character's lips and jaw move exactly with the spoken Turkish words, speaking only while his mouth is clearly visible facing the camera, and his mouth is closed and still when he is not speaking. Natural realistic voice with real room-tone and outdoor ambience, no music, no narrator, no subtitles, no captions, no on-screen text, no flags, no insignia.",
+ "sahneler": [
+  {
+   "ad": "s1",
+   "ana": "yuru",
+   "istem": "Character reference: Yuru (the serious lean man with rectangular glasses, grey temples, black mustache and a flat deadpan mouth), a real live-action actor in a worn dusty patched khaki-brown early-twentieth-century infantry uniform and a battered khaki wool field cap with a neck flap, sitting alone on a wooden crate in a sandy trench in a vast empty desert at dawn, wiping the dust off a rusty tin mug with his sleeve, a long-dead campfire beside him. He slowly looks up at the camera, sighs, and says in a low, dry, tired, deadpan Istanbul Turkish voice: \"Sabah oldu. Yine kimse gelmedi.\" Ambient sound: soft desert wind, a few flies, distant sand shifting. Only this one man in the frame, his face, glasses, mustache and uniform stay exactly the same. Static medium shot."
+  },
+  {
+   "ad": "s2",
+   "ana": "hadi",
+   "istem": "Character reference: Hadi (the cheerful round-faced stocky man with a thick black mustache, no glasses), a real live-action actor in a worn dusty patched khaki-brown early-twentieth-century infantry uniform and a battered khaki wool field cap with a neck flap, asleep on a pile of sandbags in a sandy desert trench with an old newspaper over his face. Behind him the trench wall is covered with thousands of white chalk tally marks drawn as groups of four vertical strokes crossed by a diagonal stroke. He jerks awake, the newspaper falls, he jumps up facing the camera, furious, and shouts in a loud, hoarse, excitable Istanbul Turkish voice, mouth wide open: \"Almanya yenilince biz neden yenik sayıldık lan?!\" Ambient sound: desert wind, rustling newspaper, sand. Only this one man in the frame, his face, mustache and uniform stay exactly the same. Medium shot, subtle handheld camera."
+  },
+  {
+   "ad": "s3",
+   "ana": "yuru",
+   "istem": "Character reference: Yuru (the serious lean man with rectangular glasses, grey temples, black mustache and a flat deadpan mouth), a real live-action actor in a worn dusty patched khaki-brown early-twentieth-century infantry uniform and a battered khaki wool field cap with a neck flap, standing in a sandy desert trench, looking straight at the camera with a calm, tired, unimpressed expression. He says in a low, dry, tired, deadpan Istanbul Turkish voice: \"Yüz sekiz yıl oldu Hadi. Bırak artık.\" then slowly shakes his head once. Ambient sound: soft desert wind. Only this one man in the frame, his face, glasses, mustache and uniform stay exactly the same. Static close medium shot."
+  },
+  {
+   "ad": "s4",
+   "ana": "hadi",
+   "istem": "Character reference: Hadi (the cheerful round-faced stocky man with a thick black mustache, no glasses), a real live-action actor in a worn dusty patched khaki-brown early-twentieth-century infantry uniform and a battered khaki wool field cap with a neck flap, in a sandy desert trench, facing the camera, kicking a sandbag in frustration, then clenching his fists and shouting straight at the camera in a loud, hoarse, outraged Istanbul Turkish voice: \"Ben bunu bir türlü kabullenemiyorum!\" Comedic, over-the-top anger, his face and open mouth clearly visible. Ambient sound: wind, thud of the kick, sand. Only this one man in the frame, his face, mustache and uniform stay exactly the same. Medium shot, subtle handheld camera."
+  },
+  {
+   "ad": "s5",
+   "ana": "yuru",
+   "istem": "Character reference: Yuru (the serious lean man with rectangular glasses, grey temples, black mustache and a flat deadpan mouth), a real live-action actor in a worn dusty patched khaki-brown early-twentieth-century infantry uniform and a battered khaki wool field cap with a neck flap, in the foreground of a sandy desert trench. Far behind him on a desert road a modern tourist coach pulls up and tourists in sun hats step out holding smartphones and cameras. Looking straight at the camera, he says in a low, dry, deadpan Istanbul Turkish voice: \"Hadi... turistler geldi.\" Ambient sound: desert wind, distant coach engine and faint chatter of tourists. Only this one soldier in the foreground, his face, glasses, mustache and uniform stay exactly the same. Static medium shot."
+  },
+  {
+   "ad": "s6",
+   "ana": "hadi",
+   "istem": "Character reference: Hadi (the cheerful round-faced stocky man with a thick black mustache, no glasses), a real live-action actor in a worn dusty patched khaki-brown early-twentieth-century infantry uniform and a battered khaki wool field cap with a neck flap, standing at the edge of a sandy desert trench holding a wooden stick like a rifle, a single lone cactus far ahead of him. He turns his face to the camera and shouts in a loud, hoarse, proud Istanbul Turkish voice, mouth wide open: \"Bıraksalar biz daha hâlâ savaşırdık!\" then charges with a battle cry across the sand toward the cactus, stumbling comically, dust flying. Ambient sound: wind, running footsteps in sand. Only this one man in the frame, his face, mustache and uniform stay exactly the same. Camera slowly tracks him."
+  },
+  {
+   "ad": "s7",
+   "ana": "yuru",
+   "istem": "Character reference: Yuru (the serious lean man with rectangular glasses, grey temples, black mustache and a flat deadpan mouth), a real live-action actor in a worn dusty patched khaki-brown early-twentieth-century infantry uniform and a battered khaki wool field cap with a neck flap, sitting on a wooden crate in a desert trench. He slowly slides a small empty rusty tin cup toward the camera with two fingers and says in a low, dry, deadpan Istanbul Turkish voice: \"Bahşiş bırakmayı unutmayın.\" Ambient sound: desert wind and faint applause from tourists far behind. Only this one man in the frame, his face, glasses, mustache and uniform stay exactly the same. Static medium shot."
+  }
+ ]
+}
