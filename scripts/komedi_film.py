@@ -9,7 +9,8 @@ sys.path.insert(0, os.path.join(KOK, "scripts"))
 sys.path.insert(0, os.path.join(KOK, "video"))
 import veo_video, podcast_ses
 
-REF_HADI, REF_YURU = f"{KOK}/assets/kart/ref-hadi.png", f"{KOK}/assets/kart/ref-yuru.png"
+REF_HADI = os.environ.get("REF_HADI") or f"{KOK}/assets/kart/ref-hadi.png"
+REF_YURU = os.environ.get("REF_YURU") or f"{KOK}/assets/kart/ref-yuru.png"
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 EN_PROFIL = {
     "hadi": ("Hadi", "Cheerful, excitable sailor on a lookout post in a comedy short film. Loud, panicky, easily thrilled.",
