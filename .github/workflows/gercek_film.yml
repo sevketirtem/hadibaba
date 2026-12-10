@@ -30,7 +30,7 @@ jobs:
           VERTEX_VIDEO_MODEL: ${{ inputs.model || 'veo-3.1-generate-001' }}
           REF_HADI: ${{ github.workspace }}/assets/kart/gercek-hadi.png
           REF_YURU: ${{ github.workspace }}/assets/kart/gercek-yuru.png
-        run: mkdir -p /tmp/film && python scripts/gercek_film2.py "${{ inputs.bilgi || 'video/film/siper2.json' }}" /tmp/film
+        run: mkdir -p /tmp/film && python scripts/gercek_film2.py "${{ inputs.bilgi || 'video/film/siper-test.json' }}" /tmp/film
       - if: always()
         run: |
           set +e
