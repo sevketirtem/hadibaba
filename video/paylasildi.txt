@@ -648,3 +648,12 @@ film-siper threads
 film-siper tiktok
 film-siper youtube
 film-siper youtube-yatay
+2026-12-11 telegram@hadibabacom
+2026-12-11 telegram@yurubaba
+2026-12-11 facebook
+2026-12-11 instagram
+2026-12-11 facebook-story
+2026-12-11 instagram-story
+2026-12-11 threads
+2026-12-11 tiktok
+2026-12-11 youtube
