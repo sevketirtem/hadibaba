@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-11",
+  "mac": "Haftanın şampiyonu",
+  "mac_alt": "15. hafta · Zirvede fark tek puan",
+  "kanca": "Hadi bu kez Trabzon dedi!",
+  "tablo": "Tahmin ligi: Hadi 18 · Yürü 29",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Ewropa xilas bû, heft puan! Şampiyonê vê hefteyê Trabzon e baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe yedi puan saydı, Trabzon'a kürsü kurdu. Geçen hafta Galatasaray'dı. Yürü baba."},
+    {"kim": "hadi", "metin": "Fark tek puan! Fırtına iki maçtır gol yemiyor, Kadıköy'den puanla döner! Görürsün baba!"},
+    {"kim": "yuru", "metin": "Perşembe oynadı, Pazar Kadıköy'de. Üç gün dinlenme. Aralık'ta şampiyon olunmaz baba."}
+  ],
+  "bitis_karti": {"baslik": "KİM HAKLI?", "hadi": "HADİ", "yuru": "YÜRÜ",
+                  "soru": "SEN KİMDEN YANASIN?", "alt": "Yoruma yaz"},
+  "aciklama": "Avrupa haftası 7 puanla bitti, zirvede fark tek puan; Hadi Trabzonspor'u şampiyon ilan etti, Yürü takvimi açtı. Sen kimden yanasın? Tu çi dibêjî? Ji kê re yî? ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/avrupa-karnesi-yedi-puan-zirve-haftasi-hadi/",
+              "yuru": "https://yurubaba.com/2026/12/hadi-trabzonu-sampiyon-ilan-etti-uc-gun-dinlenme/"}
+}
