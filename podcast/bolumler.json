@@ -640,5 +640,20 @@
   "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-11/hadi-vs-yuru-2026-12-11.mp4",
   "boyut": 6291373,
   "sure": 262
+ },
+ {
+  "tarih": "2026-12-12",
+  "no": 44,
+  "baslik": "Eyüpspor–Galatasaray: Hadi dört gol istiyor, Yürü iki diyor",
+  "aciklama": "Lider Galatasaray bu akşam 19.00'da son sıradaki Eyüpspor'un konuğu. Hadi 1-4 dedi, Yürü 0-2; dün akşamki Amed şovunu da unutmadılar.",
+  "yazilar": {
+   "hadi": "https://hadibaba.com/2026/12/eyupspor-galatasaray-hadi-bir-dort-diyor/",
+   "yuru": "https://yurubaba.com/2026/12/eyupspor-galatasaray-hadi-bir-dort-dedi-ben-sifir-iki/"
+  },
+  "yayin": "2026-12-12T05:47:09+00:00",
+  "ses_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-12/hadi-vs-yuru-2026-12-12.mp3",
+  "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-12/hadi-vs-yuru-2026-12-12.mp4",
+  "boyut": 5970381,
+  "sure": 249
  }
 ]
