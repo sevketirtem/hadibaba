@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-12",
+  "mac": "Eyüpspor – Galatasaray",
+  "mac_alt": "15. hafta · Cumartesi 19.00",
+  "kanca": "Hadi lidere dört gol yazdı!",
+  "tablo": "Tahmin ligi: Hadi 19 · Yürü 30",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îro Galatasaray li Eyüpê dilîze, ez dibêjim yek-çar baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe dört gol istedi. Eyüp son beş maçta iki gol attı, sen bir de hediye ettin baba."},
+    {"kim": "hadi", "metin": "Lider 35 puan, Eyüp 4! Barış Alper altı maçta altı gol, 1-4 geliyor! Görürsün baba!"},
+    {"kim": "yuru", "metin": "Atina'dan dört gün sonra, eksik hücumla beş gol mü? Ben 0-2 diyorum. Görürüz baba."}
+  ],
+  "bitis_karti": {"baslik": "TAHMİNLER", "hadi": "1-4", "yuru": "0-2",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Lider Galatasaray bu akşam 19.00'da son sıradaki Eyüpspor'un konuğu: Hadi 1-4 dedi, Yürü 0-2. Senin skorun ne? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/eyupspor-galatasaray-hadi-bir-dort-diyor/",
+              "yuru": "https://yurubaba.com/2026/12/eyupspor-galatasaray-hadi-bir-dort-dedi-ben-sifir-iki/"}
+}
