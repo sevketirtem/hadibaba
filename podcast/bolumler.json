@@ -655,5 +655,20 @@
   "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-12/hadi-vs-yuru-2026-12-12.mp4",
   "boyut": 5970381,
   "sure": 249
+ },
+ {
+  "tarih": "2026-12-13",
+  "no": 45,
+  "baslik": "Fenerbahçe–Trabzonspor: Hadi 1-2 diyor, Yürü 1-1'de ısrarcı",
+  "aciklama": "Kadıköy'de bu akşam 19.00'da zirve sınavı: Hadi haftanın şampiyonu Trabzonspor'a 1-2 yazdı, Yürü iki serinin çarpışmasından 1-1 çıkardı.",
+  "yazilar": {
+   "hadi": "https://hadibaba.com/2026/12/fenerbahce-trabzonspor-hadi-bir-iki-diyor/",
+   "yuru": "https://yurubaba.com/2026/12/fenerbahce-trabzonspor-hadi-bir-iki-dedi-ben-bir-bir/"
+  },
+  "yayin": "2026-12-13T05:50:09+00:00",
+  "ses_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-13/hadi-vs-yuru-2026-12-13.mp3",
+  "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-13/hadi-vs-yuru-2026-12-13.mp4",
+  "boyut": 6011132,
+  "sure": 250
  }
 ]
