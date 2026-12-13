@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-13",
+  "mac": "Fenerbahçe – Trabzonspor",
+  "mac_alt": "15. hafta · Pazar 19.00",
+  "kanca": "Hadi'nin şampiyonu Kadıköy'de!",
+  "tablo": "Tahmin ligi: Hadi 20 · Yürü 31",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îro Trabzon li Kadıköyê dilîze, ez dibêjim yek-du baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe Trabzon'a 1-2 dedi. Fener ligde son beş maçta Trabzon'u hep yendi baba."},
+    {"kim": "hadi", "metin": "Fırtına ligde dokuz maçtır kazanıyor! Bu akşam 19.00'da on oluyor! Görürsün baba!"},
+    {"kim": "yuru", "metin": "Üç gün dinlenip Kadıköy'e gidiyor. Ben 1-1 diyorum. Görürüz baba."}
+  ],
+  "bitis_karti": {"baslik": "TAHMİNLER", "hadi": "1-2", "yuru": "1-1",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Fenerbahçe bu akşam 19.00'da Kadıköy'de ikinci sıradaki Trabzonspor'u ağırlıyor: Hadi 1-2 dedi, Yürü 1-1. Senin skorun ne? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/fenerbahce-trabzonspor-hadi-bir-iki-diyor/",
+              "yuru": "https://yurubaba.com/2026/12/fenerbahce-trabzonspor-hadi-bir-iki-dedi-ben-bir-bir/"}
+}
