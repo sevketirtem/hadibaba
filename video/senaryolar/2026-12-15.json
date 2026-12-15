@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-15",
+  "mac": "Kasımpaşa – Fenerbahçe",
+  "mac_alt": "16. hafta · Cuma 20.00",
+  "kanca": "Hadi'nin yeni şampiyonu Paşa!",
+  "tablo": "Tahmin ligi: Hadi 23 · Yürü 32",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îne êvarê Kasımpaşa û Fenerbahçe, ez pir kêfxweş im baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, Cuma maçını müjdeledi. Tacı da çoktan taktı baba."},
+    {"kim": "hadi", "metin": "İkisi de 27 puan! Paşa deplasmanda 16 puan topladı, bu hafta şampiyon Paşa baba!"},
+    {"kim": "yuru", "metin": "Maç Paşa'nın evinde. Evde 7 maçta 11 puan. Sekiz günde dördüncü taç. Sakin ol baba."}
+  ],
+  "bitis_karti": {"baslik": "KİM HAKLI?", "hadi": "HADİ", "yuru": "YÜRÜ",
+                  "soru": "SEN KİMDEN YANASIN?", "alt": "Yoruma yaz"},
+  "aciklama": "Kasımpaşa ile Fenerbahçe 27'şer puanla Cuma 20.00'de karşılaşıyor; Hadi tacı Paşa'ya taktı, Yürü iç saha karnesini açtı. Sen kimden yanasın? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/kasimpasa-fenerbahce-yirmi-yedi-puanlik-duello-hadi/",
+              "yuru": "https://yurubaba.com/2026/12/hadi-kasimpasayi-sampiyon-ilan-etti-ama-mac-evde/"}
+}
