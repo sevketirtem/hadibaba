@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-16",
+  "mac": "Amedspor – Göztepe",
+  "mac_alt": "16. hafta · Cuma 20.00",
+  "kanca": "Ev mi kazanır, bavul mu?",
+  "tablo": "Tahmin ligi: Hadi 23 · Yürü 32",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îne êvarê Amed li malê dilîze, ez pir kêfxweş im baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, Cuma Amed evde dedi. Göztepe yolda 8 maçta 15 puan aldı baba."},
+    {"kim": "hadi", "metin": "Amed evde 8 maçta 19 puan aldı, tek yenilgi! Diyarbakır kalesi düşmez baba!"},
+    {"kim": "yuru", "metin": "Ligin iyi evi, ligin iyi bavulu. Kilitle anahtar aynı maçta. Görürüz baba."}
+  ],
+  "bitis_karti": {"baslik": "KİM HAKLI?", "hadi": "HADİ", "yuru": "YÜRÜ",
+                  "soru": "SEN KİMDEN YANASIN?", "alt": "Yoruma yaz"},
+  "aciklama": "Amedspor, Cuma 20.00'de Göztepe'yi ağırlıyor: Hadi Amed'in iç saha karnesine güveniyor, Yürü Göztepe'nin deplasman rakamlarını açtı. Sence ev mi kazanır, bavul mu? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/amedspor-goztepe-diyarbakir-kalesi-hadi/",
+              "yuru": "https://yurubaba.com/2026/12/amedspor-goztepe-hadi-evi-gordu-bavulu-gormedi/"}
+}
