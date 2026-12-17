@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-17",
+  "mac": "Transfer kulisi",
+  "mac_alt": "Ara transfer · 1 Ocak – 5 Şubat",
+  "kanca": "Vitrin mi, takvim mi?",
+  "tablo": "Tahmin ligi: Hadi 23 · Yürü 32",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Di Çileyê de transfer dest pê dike, ez pir kêfxweş im baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, transfer dedi. 1 Ocak'ta açılır, 5 Şubat'ta kapanır baba."},
+    {"kim": "hadi", "metin": "Beşiktaş üç bölgeye takviye istiyor, Kartal Şubat'ta uçar baba!"},
+    {"kim": "yuru", "metin": "İstemek başka, imza başka. Hayal bedava, bonservis değil baba."}
+  ],
+  "bitis_karti": {"baslik": "KİM HAKLI?", "hadi": "HADİ", "yuru": "YÜRÜ",
+                  "soru": "SEN KİMDEN YANASIN?", "alt": "Yoruma yaz"},
+  "aciklama": "Ara transfer 1 Ocak'ta açılıyor: Hadi vitrine yapıştı, Yürü takvimi ve iddiaları ayırdı. Ocak'ta takımına kim gelsin? Tu çi dibêjî? Ramana xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/ara-transfer-bir-ocakta-aciliyor-hadi/",
+              "yuru": "https://yurubaba.com/2026/12/ara-transfer-hadi-vitrine-bakti-ben-takvime/"}
+}
