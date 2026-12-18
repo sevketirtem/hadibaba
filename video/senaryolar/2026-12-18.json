@@ -1,0 +1,38 @@
+{
+  "tarih": "2026-12-18",
+  "mac": "Amedspor – Göztepe",
+  "mac_alt": "16. hafta · Cuma 20.00",
+  "kanca": "Hadi, Yürü'nün skorunu da yazdı!",
+  "tablo": "Tahmin ligi: Hadi 23 · Yürü 32",
+  "mesajlar": [
+    {
+      "kim": "hadi",
+      "metin": "Silav Amedî! Îşev Amed li malê ye, ez du-sifir dibêjim baba!",
+      "dil": "ku"
+    },
+    {
+      "kim": "yuru",
+      "metin": "Kürtçe selam verdi, iki sıfır dedi. Göztepe yolda 8 maçta 15 puan aldı baba."
+    },
+    {
+      "kim": "hadi",
+      "metin": "Göztepe yedi eksikle geliyor! Kale kapalı, Diyarbakır'da 2-0 alırız baba!"
+    },
+    {
+      "kim": "yuru",
+      "metin": "Amed'de de eksik var. İyi ev, iyi deplasman: 1-1. Görürüz baba."
+    }
+  ],
+  "bitis_karti": {
+    "baslik": "TAHMİNLER",
+    "hadi": "2-0",
+    "yuru": "1-1",
+    "hadi_soz": "Yaparız baba!",
+    "yuru_soz": "Görürüz baba."
+  },
+  "aciklama": "Amedspor–Göztepe bu akşam 20.00'de: Hadi 2-0 dedi, Yürü 1-1'de ısrarcı. Senin skorun ne? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {
+    "hadi": "https://hadibaba.com/2026/12/amedspor-goztepe-hadi-iki-sifir-diyor/",
+    "yuru": "https://yurubaba.com/2026/12/amedspor-goztepe-hadi-iki-sifir-dedi-ben-bir-bir/"
+  }
+}
