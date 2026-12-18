@@ -724,3 +724,12 @@ aytis-8 youtube
 2026-12-17 threads
 2026-12-17 tiktok
 2026-12-17 youtube
+2026-12-18 telegram@hadibabacom
+2026-12-18 telegram@yurubaba
+2026-12-18 facebook
+2026-12-18 instagram
+2026-12-18 facebook-story
+2026-12-18 instagram-story
+2026-12-18 threads
+2026-12-18 tiktok
+2026-12-18 youtube
