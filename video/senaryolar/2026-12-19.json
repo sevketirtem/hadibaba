@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-19",
+  "mac": "Galatasaray – Alanyaspor",
+  "mac_alt": "16. hafta · Cumartesi 19.00",
+  "kanca": "Hadi bir haftada iki şampiyon seçti!",
+  "tablo": "Tahmin ligi: Hadi 24 · Yürü 32",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îro Galatasaray li malê ye, ez dibêjim sê-sifir baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, üç sıfır dedi. Osimhen de Leao da yok baba."},
+    {"kim": "hadi", "metin": "Lider 38 puan, Alanya dokuz maçtır kazanamıyor! Biri yoksa öteki atar baba!"},
+    {"kim": "yuru", "metin": "Galatasaray kazanır ama üç zor. Ben 2-0 yazdım. Aralık'ta şampiyon olunmaz baba."}
+  ],
+  "bitis_karti": {"baslik": "TAHMİNLER", "hadi": "3-0", "yuru": "2-0",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Galatasaray–Alanyaspor bu akşam 19.00'da: Hadi 3-0 dedi, Yürü 2-0'da. Senin skorun ne? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/galatasaray-alanyaspor-hadi-uc-sifir-diyor/",
+              "yuru": "https://yurubaba.com/2026/12/galatasaray-alanyaspor-hadi-iki-sampiyon-ben-iki-sifir/"}
+}
