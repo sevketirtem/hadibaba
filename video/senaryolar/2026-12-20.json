@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-20",
+  "mac": "Beşiktaş – Rizespor",
+  "mac_alt": "16. hafta · Pazar 19.00",
+  "kanca": "Hadi yine aynı skoru yazdı!",
+  "tablo": "Tahmin ligi: Hadi 24 · Yürü 32",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îro Beşiktaş li malê ye, ez dibêjim sê-yek baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, geçen haftanın üç birini ısıttı. Ben 2-1 dedim baba."},
+    {"kim": "hadi", "metin": "Kartal kazanırsa 35 puanla ikinci! Bu haftanın şampiyonu Beşiktaş baba!"},
+    {"kim": "yuru", "metin": "Bir gecelik ikincilik. Yarın Trabzonspor oynuyor. Sakin ol baba."}
+  ],
+  "bitis_karti": {"baslik": "TAHMİNLER", "hadi": "3-1", "yuru": "2-1",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Beşiktaş–Rizespor bu akşam 19.00'da: Hadi 3-1 dedi, Yürü 2-1'de. Senin skorun ne?",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/besiktas-rizespor-hadi-uc-bir-diyor/",
+              "yuru": "https://yurubaba.com/2026/12/besiktas-rizespor-hadi-yine-uc-bir-ben-iki-bir/"}
+}
