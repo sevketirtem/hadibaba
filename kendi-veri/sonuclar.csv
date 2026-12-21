@@ -133,15 +133,15 @@ tarih,hafta,ev,dep,ev_gol,dep_gol,durum,id
 2026-12-13 16:00,15,Göztepe,Konyaspor,3,1,bitti,1584499
 2026-12-13 16:00,15,Rizespor,Başakşehir,2,0,bitti,1584501
 2026-12-13 19:00,15,Fenerbahçe,Trabzonspor,3,1,bitti,1584497
-2026-12-14 20:00,15,Gaziantep FK,Beşiktaş,,,,1584498
-2026-12-18 20:00,16,Kasımpaşa,Fenerbahçe,,,,1584507
-2026-12-18 20:00,16,Amed,Göztepe,,,,1584502
-2026-12-19 13:30,16,Konyaspor,Eyüpspor,,,,1584508
-2026-12-19 16:00,16,Başakşehir,Erzurumspor FK,,,,1584503
-2026-12-19 19:00,16,Galatasaray,Alanyaspor,,,,1584505
-2026-12-20 13:30,16,Gençlerbirliği S.K.,Çorum FK,,,,1584506
-2026-12-20 16:00,16,Samsunspor,Gaziantep FK,,,,1584509
-2026-12-20 19:00,16,Beşiktaş,Rizespor,,,,1584504
+2026-12-14 20:00,15,Gaziantep FK,Beşiktaş,1,3,bitti,1584498
+2026-12-18 20:00,16,Kasımpaşa,Fenerbahçe,0,0,bitti,1584507
+2026-12-18 20:00,16,Amed,Göztepe,3,0,bitti,1584502
+2026-12-19 13:30,16,Konyaspor,Eyüpspor,1,0,bitti,1584508
+2026-12-19 16:00,16,Başakşehir,Erzurumspor FK,1,1,bitti,1584503
+2026-12-19 19:00,16,Galatasaray,Alanyaspor,1,1,bitti,1584505
+2026-12-20 13:30,16,Gençlerbirliği S.K.,Çorum FK,2,1,bitti,1584506
+2026-12-20 16:00,16,Samsunspor,Gaziantep FK,1,1,bitti,1584509
+2026-12-20 19:00,16,Beşiktaş,Rizespor,3,0,bitti,1584504
 2026-12-21 20:00,16,Trabzonspor,Kocaelispor,,,,1584510
 2027-01-17 15:00,17,Fenerbahçe,Amed,,,,1584515
 2027-01-17 15:00,17,Göztepe,Beşiktaş,,,,1584517
