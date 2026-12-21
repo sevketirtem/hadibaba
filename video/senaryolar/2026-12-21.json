@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-21",
+  "mac": "Trabzonspor – Kocaelispor",
+  "mac_alt": "16. hafta · Pazartesi 20.00",
+  "kanca": "Hadi'nin kupası Karadeniz'e geçti!",
+  "tablo": "Tahmin ligi: Hadi 25 · Yürü 33",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îro Trabzonspor li malê ye, ez dibêjim du-sifir baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, dünkü kupayı Karadeniz'e taşıdı. Ben 1-1 diyorum baba."},
+    {"kim": "hadi", "metin": "Kazanırsa 37 puanla ikinci! Bu haftanın şampiyonu Trabzonspor baba!"},
+    {"kim": "yuru", "metin": "Kocaelispor yedi maçtır yenilmiyor. Aralık'ta şampiyon olunmaz baba."}
+  ],
+  "bitis_karti": {"baslik": "TAHMİNLER", "hadi": "2-0", "yuru": "1-1",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Trabzonspor–Kocaelispor bu akşam 20.00'de Papara Park'ta: Hadi 2-0 dedi, Yürü 1-1'de. Senin skorun ne?",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/trabzonspor-kocaelispor-hadi-iki-sifir-diyor/",
+              "yuru": "https://yurubaba.com/2026/12/trabzonspor-kocaelispor-hadi-iki-sifir-ben-bir-bir/"}
+}
