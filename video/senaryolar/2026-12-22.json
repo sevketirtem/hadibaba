@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-22",
+  "mac": "Adana 01 FK – Amedspor",
+  "mac_alt": "Ziraat Türkiye Kupası 5. tur · Salı 18.00",
+  "kanca": "Yedi maçın altısında ne oldu?",
+  "tablo": "Tahmin ligi: Hadi 25 · Yürü 33",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îro maça kupayê heye, ez dibêjim sê-sifir ji bo Amedê baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kürtçe selam verdi, Amed üç atar yemez dedi. Ben 1-2 diyorum baba."},
+    {"kim": "hadi", "metin": "Son iki lig maçında yedi attı, sıfır yedi! Kapı duvar, kupayı da alırız baba!", "duygu": "sevinc"},
+    {"kim": "yuru", "metin": "Deplasmanda yedi lig maçının altısında gol yedi. Sakin ol baba."}
+  ],
+  "bitis_karti": {"baslik": "KUPA TAHMİNİ", "hadi": "0-3", "yuru": "1-2",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Adana 01 FK–Amedspor kupa maçı bu akşam 18.00'de: Hadi 0-3 dedi, Yürü 1-2'de. Senin skorun ne? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/adana-01-fk-amedspor-kupa-hadi-sifir-uc-diyor/",
+              "yuru": "https://yurubaba.com/2026/12/adana-01-fk-amedspor-hadi-sifir-uc-ben-bir-iki/"}
+}
