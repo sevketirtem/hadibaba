@@ -1,0 +1,18 @@
+{
+  "tarih": "2026-12-23",
+  "mac": "Galatasaray – Muşspor",
+  "mac_alt": "Ziraat Türkiye Kupası 5. tur · Çarşamba 20.30",
+  "kanca": "Hadi sıfırı nereden buldu?",
+  "tablo": "Tahmin ligi: Hadi 25 · Yürü 33",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Amedê sê gol avêtin, îro dor a Galatasarayê ye baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Amed üç attı, sıra Galatasaray'da dedi. Yediği golü yine söylemedi baba."},
+    {"kim": "hadi", "metin": "Lider bu akşam Muşspor'a karşı coşar! 5-0 diyorum, yaparız baba!"},
+    {"kim": "yuru", "metin": "Dün beş Süper Lig takımının dördü gol yedi. Ben 3-1 diyorum, görürüz baba."}
+  ],
+  "bitis_karti": {"baslik": "KUPA TAHMİNİ", "hadi": "5-0", "yuru": "3-1",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Galatasaray–Muşspor kupa maçı bu akşam 20.30'da: Hadi 5-0 dedi, Yürü 3-1'de. Senin skorun ne? Tu çi dibêjî? Pêşbîniya xwe binivîse! ⚽",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/galatasaray-musspor-kupa-hadi-bes-sifir-diyor/",
+              "yuru": "https://yurubaba.com/2026/12/galatasaray-musspor-hadi-bes-sifir-ben-uc-bir/"}
+}
