@@ -805,5 +805,20 @@
   "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-22/hadi-vs-yuru-2026-12-22.mp4",
   "boyut": 6292000,
   "sure": 262
+ },
+ {
+  "tarih": "2026-12-23",
+  "no": 55,
+  "baslik": "Galatasaray–Muşspor: Hadi 5-0 diyor, Yürü yenen golü sayıyor",
+  "aciklama": "Kupada sıra liderde: Galatasaray bu akşam 20.30'da Muşspor'la oynuyor. Hadi beş gol bekliyor, Yürü dün kupada gol yiyen dört Süper Lig takımını hatırlatıyor.",
+  "yazilar": {
+   "hadi": "https://hadibaba.com/2026/12/galatasaray-musspor-kupa-hadi-bes-sifir-diyor/",
+   "yuru": "https://yurubaba.com/2026/12/galatasaray-musspor-hadi-bes-sifir-ben-uc-bir/"
+  },
+  "yayin": "2026-12-23T05:48:00+00:00",
+  "ses_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-23/hadi-vs-yuru-2026-12-23.mp3",
+  "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-23/hadi-vs-yuru-2026-12-23.mp4",
+  "boyut": 6006743,
+  "sure": 250
  }
 ]
