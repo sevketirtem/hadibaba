@@ -1,0 +1,38 @@
+{
+  "tarih": "2026-12-24",
+  "mac": "Beşiktaş – Eskişehirspor",
+  "mac_alt": "Ziraat Türkiye Kupası 5. tur · Perşembe 20.30",
+  "kanca": "Bu sefer sıfırı Yürü yazdı!",
+  "tablo": "Tahmin ligi: Hadi 25 · Yürü 33",
+  "mesajlar": [
+    {
+      "kim": "hadi",
+      "metin": "Silav hevalno! Eskişehirspor piştî deh salan tê Stenbolê baba!",
+      "dil": "ku"
+    },
+    {
+      "kim": "yuru",
+      "metin": "Es-Es on yıl sonra İstanbul'da dedi. Selamı doğru, ya skoru baba?"
+    },
+    {
+      "kim": "hadi",
+      "metin": "Beşiktaş 4-1! Al sana Es-Es golü, keyif kaçırıcı! Yaparız baba!"
+    },
+    {
+      "kim": "yuru",
+      "metin": "Dün altı takımın dördü gol yemedi. Bu sefer sıfır benden: 2-0. Görürüz baba."
+    }
+  ],
+  "bitis_karti": {
+    "baslik": "KUPA TAHMİNİ",
+    "hadi": "4-1",
+    "yuru": "2-0",
+    "hadi_soz": "Yaparız baba!",
+    "yuru_soz": "Görürüz baba."
+  },
+  "aciklama": "Beşiktaş–Eskişehirspor kupa maçı bu akşam 20.30'da: Hadi 4-1 dedi, Yürü 2-0'da. Senin skorun ne?",
+  "yazilar": {
+    "hadi": "https://hadibaba.com/2026/12/besiktas-eskisehirspor-kupa-hadi-dort-bir-diyor/",
+    "yuru": "https://yurubaba.com/2026/12/besiktas-eskisehirspor-hadi-dort-bir-ben-iki-sifir/"
+  }
+}
