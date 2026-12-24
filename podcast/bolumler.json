@@ -820,5 +820,20 @@
   "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-23/hadi-vs-yuru-2026-12-23.mp4",
   "boyut": 6006743,
   "sure": 250
+ },
+ {
+  "tarih": "2026-12-24",
+  "no": 56,
+  "baslik": "Beşiktaş–Eskişehirspor: Sıfırı bu sefer Yürü yazdı",
+  "aciklama": "Es-Es on yıl sonra Beşiktaş'ın karşısında: bu akşam 20.30, Tüpraş Stadyumu. Hadi 4-1 diyor, Yürü 2-0'da; 19.00'da ise 21 yıl sonra gelen Trabzon derbisi var.",
+  "yazilar": {
+   "hadi": "https://hadibaba.com/2026/12/besiktas-eskisehirspor-kupa-hadi-dort-bir-diyor/",
+   "yuru": "https://yurubaba.com/2026/12/besiktas-eskisehirspor-hadi-dort-bir-ben-iki-sifir/"
+  },
+  "yayin": "2026-12-24T05:54:46+00:00",
+  "ses_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-24/hadi-vs-yuru-2026-12-24.mp3",
+  "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-24/hadi-vs-yuru-2026-12-24.mp4",
+  "boyut": 6234949,
+  "sure": 260
  }
 ]
