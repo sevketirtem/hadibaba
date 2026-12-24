@@ -169,8 +169,9 @@ def main():
 
     # GoatCounter bazen saatli aralığa 404 veriyor (30 Ekim); sırayla başka biçimler denenir
     denemeler = [params,
-                 {"start": gun.isoformat(), "end": gun.isoformat()},
-                 {"start": bas.strftime("%Y-%m-%dT%H:%M:%SZ"), "end": (son - timedelta(hours=1)).strftime("%Y-%m-%dT%H:%M:%SZ")}]
+                 {"start": bas.strftime("%Y-%m-%dT%H:%M:%SZ"), "end": (son - timedelta(hours=1)).strftime("%Y-%m-%dT%H:%M:%SZ")},
+                 # start == end aralığı boş sayılıp hep 0 dönebiliyor; bitiş ertesi gün olsun
+                 {"start": gun.isoformat(), "end": (gun + timedelta(days=1)).isoformat()}]
     yol = "stats/total"
     try:
         for n, p in enumerate(denemeler):
