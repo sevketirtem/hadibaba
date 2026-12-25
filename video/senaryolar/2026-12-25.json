@@ -1,0 +1,19 @@
+{
+  "tarih": "2026-12-25",
+  "mac": "Kupa kurası günü",
+  "mac_alt": "Türkiye Kupası son 16 · Cuma 15.00",
+  "kanca": "Hadi kurayı TFF'den önce çekti!",
+  "tablo": "Tahmin ligi: Hadi 25 · Yürü 33",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îro roja qurayê ye, ez pir kêfxweş im baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Bugün kura günü dedi. Sekiz eşleşme yazmış, şansı kırk binde bir baba."},
+    {"kim": "hadi", "metin": "Richarlison da Trabzonspor'da! İlk maçında gol atar, yaparız baba!", "duygu": "sevinc"},
+    {"kim": "yuru", "metin": "Sözleşme iki buçuk yıl, taksit altı yıl. Golü sonra konuşuruz, sakin ol baba."}
+  ],
+  "bitis_karti": {"baslik": "KİM HAKLI?", "hadi": "HADİ", "yuru": "YÜRÜ",
+                  "soru": "SEN KİMDEN YANASIN?", "alt": "Yoruma yaz",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Türkiye Kupası son 16 kurası bugün 15.00'te: Hadi sekiz eşleşmeyi de yazdı, Yürü ihtimali hesapladı. Senin takımına kim çıksın?",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/turkiye-kupasi-son-16-kurasi-hadi-sekiz-eslesme/",
+              "yuru": "https://yurubaba.com/2026/12/turkiye-kupasi-kurasi-hadi-sekiz-eslesme-kirk-bin-ihtimal/"}
+}
