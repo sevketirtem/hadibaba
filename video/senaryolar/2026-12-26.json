@@ -1,0 +1,19 @@
+{
+  "tarih": "2026-12-26",
+  "mac": "Kupa kurası çekildi",
+  "mac_alt": "Türkiye Kupası son 16 · 12-14 Ocak",
+  "kanca": "Hadi sekizde kaç bildi?",
+  "tablo": "Tahmin ligi: Hadi 25 · Yürü 33",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Qura hat kişandin, min sifir zanî baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Kura çekildi, sıfır bildim dedi. Kürtçe söyleyince de sıfır baba."},
+    {"kim": "hadi", "metin": "Yeni liste hazır! Beşiktaş Kasımpaşa'yı geçer, yaparız baba!"},
+    {"kim": "yuru", "metin": "Kasımpaşa ligde evinde sekiz maçtır yenilmedi. Ben ev sahibini yazdım, görürüz baba."}
+  ],
+  "bitis_karti": {"baslik": "KİM TURLAR?", "hadi": "HADİ", "yuru": "YÜRÜ",
+                  "soru": "SEN KİMDEN YANASIN?", "alt": "Yoruma yaz",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Türkiye Kupası son 16 kurası çekildi: Hadi sekiz eşleşmede sıfır çekti, Yürü iç saha hesabına baktı. Kasımpaşa–Beşiktaş maçında sence kim turlar?",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/kupa-kurasi-sekizde-sifir-hadi-yeni-liste/",
+              "yuru": "https://yurubaba.com/2026/12/kupa-kurasi-hadi-sekizde-sifir-yuzde-37/"}
+}
