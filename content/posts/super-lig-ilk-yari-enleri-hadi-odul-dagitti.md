@@ -28,7 +28,7 @@ Baba bu adam ne yaptı böyle! [Amedspor](/takim/amedspor/)'un golcüsü **16 go
 - **Salah** 11
 - **Greenwood** 10
 
-Şimdi sıkı durun. Ligde beş takım var ki **toplam golleri Orban'dan az!** Bir adam, beş takımı tek başına geçti. Tamamı [krallar sayfasında](/krallar/).
+Şimdi sıkı durun. Ligde beş takım var ki **toplam golleri Orban'dan az!** Bir adam, beş takımı tek başına geçti.
 
 ## Altın Kazan: Beşiktaş
 
