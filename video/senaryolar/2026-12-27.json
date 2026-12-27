@@ -1,0 +1,41 @@
+{
+  "tarih": "2026-12-27",
+  "mac": "İlk yarının en'leri",
+  "mac_alt": "Süper Lig · 16 hafta · 429 gol",
+  "kanca": "Bir adam beş takımı geçti!",
+  "tablo": "Tahmin ligi: Hadi 25 · Yürü 33",
+  "mesajlar": [
+    {
+      "kim": "hadi",
+      "metin": "Silav hevalno! Orban şanzdeh gol avêtin, padîşahê golan e baba!",
+      "dil": "ku"
+    },
+    {
+      "kim": "yuru",
+      "metin": "Orban 16 gol attı, gol kralı dedi. Sezon bitmeden taç takılmaz baba."
+    },
+    {
+      "kim": "hadi",
+      "metin": "Beş takımın her birinden fazla attı! Altın Krampon onun, yaparız baba!",
+      "duygu": "sevinc"
+    },
+    {
+      "kim": "yuru",
+      "metin": "Senin sevdiğin 3-1 ise 144 maçta yedi kez çıktı. Sakin ol baba."
+    }
+  ],
+  "bitis_karti": {
+    "baslik": "KİM HAKLI?",
+    "hadi": "HADİ",
+    "yuru": "YÜRÜ",
+    "soru": "SEN KİMDEN YANASIN?",
+    "alt": "Yoruma yaz",
+    "hadi_soz": "Yaparız baba!",
+    "yuru_soz": "Görürüz baba."
+  },
+  "aciklama": "Süper Lig'de 16 haftada 429 gol atıldı: Hadi ödülleri dağıttı, Yürü rakamları açtı. Sence ilk yarının en iyi oyuncusu kim?",
+  "yazilar": {
+    "hadi": "https://hadibaba.com/2026/12/super-lig-ilk-yari-enleri-hadi-odul-dagitti/",
+    "yuru": "https://yurubaba.com/2026/12/super-lig-ilk-yari-429-gol-hadi-odul-ben-dipnot/"
+  }
+}
