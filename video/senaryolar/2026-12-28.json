@@ -1,0 +1,19 @@
+{
+  "tarih": "2026-12-28",
+  "mac": "Süper Kupa haftaya",
+  "mac_alt": "Yarı finaller · 4-5 Ocak 20.30",
+  "kanca": "Hadi kupayı şimdiden verdi!",
+  "tablo": "Tahmin ligi: Hadi 25 · Yürü 33",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Hefteya bê kûpa heye, ez pir kêfxweş im baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Haftaya kupa var dedi. Kendisi kupayı bugünden dağıttı baba."},
+    {"kim": "hadi", "metin": "Final Galatasaray Trabzonspor! Kupa Fırtına'nın, alırız baba!", "duygu": "sevinc"},
+    {"kim": "yuru", "metin": "Fenerbahçe ligde Trabzonspor'u son altı maçta altı kez yendi. Sakin ol baba."}
+  ],
+  "bitis_karti": {"baslik": "KİM HAKLI?", "hadi": "HADİ", "yuru": "YÜRÜ",
+                  "soru": "SEN KİMDEN YANASIN?", "alt": "Yoruma yaz",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Süper Kupa yarı finalleri 4 ve 5 Ocak'ta: Hadi finale Galatasaray–Trabzonspor yazdı, Yürü Galatasaray–Fenerbahçe dedi. Sence finalde kimler var?",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/super-kupa-yari-final-haftaya-hadi-final-yazdi/",
+              "yuru": "https://yurubaba.com/2026/12/super-kupa-hadi-finali-yazdi-ben-takvimi-saydim/"}
+}
