@@ -1,0 +1,19 @@
+{
+  "tarih": "2026-12-29",
+  "mac": "Transfer kulisi",
+  "mac_alt": "Ara transfer · 1 Ocak Cuma açılıyor",
+  "kanca": "Hadi çuvalı açtı, Yürü kapattı!",
+  "tablo": "Tahmin ligi: Hadi 25 · Yürü 33",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Orban li Amedê dimîne, ez pir kêfxweş im baba!", "dil": "ku", "duygu": "sevinc"},
+    {"kim": "yuru", "metin": "Orban Amed'de kalıyor dedi. 16 gollük adamı kim bırakır, sakin ol baba."},
+    {"kim": "hadi", "metin": "Kışın şampiyonu Beşiktaş! Transfer 1 Ocak'ta açılıyor, yaparız baba!"},
+    {"kim": "yuru", "metin": "Cuma günü Trabzonspor demiştin. Dükkân açılmadan iki şampiyon, yürü baba."}
+  ],
+  "bitis_karti": {"baslik": "KİM HAKLI?", "hadi": "HADİ", "yuru": "YÜRÜ",
+                  "soru": "SEN KİMDEN YANASIN?", "alt": "Yoruma yaz",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Ara transfer 1 Ocak Cuma açılıyor: Hadi yılbaşı çuvalını açtı, Yürü yabancı kontenjanını saydı. Sence takımının en çok hangi mevkiye takviyeye ihtiyacı var?",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/ara-transfere-uc-gun-orban-kaliyor-hadi-cuvali/",
+              "yuru": "https://yurubaba.com/2026/12/ara-transfere-uc-gun-hadi-cuval-ben-kontenjan/"}
+}
