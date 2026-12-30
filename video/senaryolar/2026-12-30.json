@@ -1,0 +1,19 @@
+{
+  "tarih": "2026-12-30",
+  "mac": "Süper Kupa hazırlığı",
+  "mac_alt": "Yarı finaller · 4-5 Ocak 20.30",
+  "kanca": "Hadi'nin adayı hâlâ izinde!",
+  "tablo": "Tahmin ligi: Hadi 25 · Yürü 33",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Betlane qediya, em vedigerin meydanê baba!", "dil": "ku"},
+    {"kim": "yuru", "metin": "Tatil bitti, sahaya dönüyoruz dedi. Trabzonspor'un izni sürüyor baba."},
+    {"kim": "hadi", "metin": "Fenerbahçe Belek'te çift antrenmanda! Kampın şampiyonu onlar, yaparız baba!", "duygu": "sevinc"},
+    {"kim": "yuru", "metin": "Kupayı Trabzonspor'a vermiştin. Birine sekiz gün düştü, diğerine dört. Sakin ol baba."}
+  ],
+  "bitis_karti": {"baslik": "KİM HAKLI?", "hadi": "HADİ", "yuru": "YÜRÜ",
+                  "soru": "SEN KİMDEN YANASIN?", "alt": "Yoruma yaz",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Süper Kupa öncesi takımlar toplanıyor: Hadi kampın şampiyonunu ilan etti, Yürü hazırlık günlerini saydı. Sence erken toplanan mı kazanır, dinlenen mi?",
+  "yazilar": {"hadi": "https://hadibaba.com/2026/12/tatil-bitti-galatasaray-toplaniyor-hadi-kampta/",
+              "yuru": "https://yurubaba.com/2026/12/super-kupa-kim-kac-gun-calisiyor-hadi-kamp-sampiyonu/"}
+}
