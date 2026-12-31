@@ -857,3 +857,12 @@ aytis-10 youtube
 2026-12-30 threads
 2026-12-30 tiktok
 2026-12-30 youtube
+2026-12-31 telegram@hadibabacom
+2026-12-31 telegram@yurubaba
+2026-12-31 facebook
+2026-12-31 instagram
+2026-12-31 facebook-story
+2026-12-31 instagram-story
+2026-12-31 threads
+2026-12-31 tiktok
+2026-12-31 youtube
