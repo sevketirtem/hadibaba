@@ -1,0 +1,41 @@
+{
+  "tarih": "2026-12-31",
+  "mac": "Yılın son atışması",
+  "mac_alt": "Ara transfer · 1 Ocak Cuma açılıyor",
+  "kanca": "Hadi 2027 için söz verdi!",
+  "tablo": "Tahmin ligi: Hadi 25 · Yürü 33",
+  "mesajlar": [
+    {
+      "kim": "hadi",
+      "metin": "Sersala we pîroz be hevalno! Sala nû bi gol be baba!",
+      "dil": "ku",
+      "duygu": "sevinc"
+    },
+    {
+      "kim": "yuru",
+      "metin": "Yeni yılınız kutlu, gollü olsun dedi. Golü başkası atacak tabii, sakin ol baba."
+    },
+    {
+      "kim": "hadi",
+      "metin": "Transfer yarın açılıyor! 2027'de Tahmin Ligi'nde öne geçiyorum, yaparız baba!"
+    },
+    {
+      "kim": "yuru",
+      "metin": "Sekiz puan geridesin. 31 Aralık'ta şampiyon olunmaz, tombala oynanır baba."
+    }
+  ],
+  "bitis_karti": {
+    "baslik": "KİM HAKLI?",
+    "hadi": "HADİ",
+    "yuru": "YÜRÜ",
+    "soru": "SEN KİMDEN YANASIN?",
+    "alt": "Yoruma yaz",
+    "hadi_soz": "Yaparız baba!",
+    "yuru_soz": "Görürüz baba."
+  },
+  "aciklama": "Yılın son atışması: Hadi 2027 sözlerini verdi, Yürü harcama limitlerini puana böldü. Takımının 2027'deki ilk transferi hangi mevkiye olsun?",
+  "yazilar": {
+    "hadi": "https://hadibaba.com/2026/12/yilin-son-gunu-transfer-gece-aciliyor-hadi-sozleri/",
+    "yuru": "https://yurubaba.com/2026/12/yilin-son-hesabi-harcama-limiti-puan-hadi-sozleri/"
+  }
+}
