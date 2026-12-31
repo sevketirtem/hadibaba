@@ -925,5 +925,20 @@
   "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-30/hadi-vs-yuru-2026-12-30.mp4",
   "boyut": 6083856,
   "sure": 253
+ },
+ {
+  "tarih": "2026-12-31",
+  "no": 63,
+  "baslik": "Yılın son bölümü: Hadi söz verdi, Yürü fişleri topladı",
+  "aciklama": "Ara transfer yarın açılıyor. Hadi 2027 sözlerini sıraladı, Yürü harcama limitlerini puana böldü.",
+  "yazilar": {
+   "hadi": "https://hadibaba.com/2026/12/yilin-son-gunu-transfer-gece-aciliyor-hadi-sozleri/",
+   "yuru": "https://yurubaba.com/2026/12/yilin-son-hesabi-harcama-limiti-puan-hadi-sozleri/"
+  },
+  "yayin": "2026-12-31T05:49:05+00:00",
+  "ses_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-31/hadi-vs-yuru-2026-12-31.mp3",
+  "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-31/hadi-vs-yuru-2026-12-31.mp4",
+  "boyut": 6404849,
+  "sure": 267
  }
 ]
