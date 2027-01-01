@@ -1,0 +1,19 @@
+{
+  "tarih": "2027-01-01",
+  "mac": "Transfer kapısı açıldı",
+  "mac_alt": "Ara transfer · 1 Ocak – 5 Şubat",
+  "kanca": "Richarlison bugün iniyor!",
+  "tablo": "Tahmin ligi: Hadi 25 · Yürü 33",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Îro Richarlison tê Trabzonê, ez pir kêfxweş im baba!", "dil": "ku", "duygu": "sevinc"},
+    {"kim": "yuru", "metin": "Richarlison bugün Trabzon'a geliyor dedi. Uçak 14.15'te, sen sabahtan pisttesin baba."},
+    {"kim": "hadi", "metin": "İlk maçında gol atar, söz! Transfer kapısı açık, yaparız baba!"},
+    {"kim": "yuru", "metin": "Tottenham'da 134 maçta 32 golü var. İlk maçta atmaz, yürü baba."}
+  ],
+  "bitis_karti": {"baslik": "KİM HAKLI?", "hadi": "HADİ", "yuru": "YÜRÜ",
+                  "soru": "SEN KİMDEN YANASIN?", "alt": "Yoruma yaz",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Ara transfer açıldı, Hadi pistte Richarlison'u bekliyor, Yürü gol ortalamasını hesapladı. Sence Richarlison ilk maçında gol atar mı?",
+  "yazilar": {"hadi": "https://hadibaba.com/2027/01/transfer-kapisi-acildi-richarlison-bugun-trabzonda/",
+              "yuru": "https://yurubaba.com/2027/01/transferde-yeni-kural-yuzde-bes-hadi-pistte-bekliyor/"}
+}
