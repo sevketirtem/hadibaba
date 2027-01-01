@@ -866,3 +866,12 @@ aytis-10 youtube
 2026-12-31 threads
 2026-12-31 tiktok
 2026-12-31 youtube
+2027-01-01 telegram@hadibabacom
+2027-01-01 telegram@yurubaba
+2027-01-01 facebook
+2027-01-01 instagram
+2027-01-01 facebook-story
+2027-01-01 instagram-story
+2027-01-01 threads
+2027-01-01 tiktok
+2027-01-01 youtube
