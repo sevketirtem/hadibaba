@@ -940,5 +940,20 @@
   "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2026-12-31/hadi-vs-yuru-2026-12-31.mp4",
   "boyut": 6404849,
   "sure": 267
+ },
+ {
+  "tarih": "2027-01-01",
+  "no": 64,
+  "baslik": "Transfer kapısı açıldı: Hadi pistte, Yürü yönetmelikte",
+  "aciklama": "Ara transfer açıldı, Richarlison bugün Trabzon'a geliyor. Hadi pistte bekliyor, Yürü FIFA'nın yeni yüzde beş kuralını anlatıyor.",
+  "yazilar": {
+   "hadi": "https://hadibaba.com/2027/01/transfer-kapisi-acildi-richarlison-bugun-trabzonda/",
+   "yuru": "https://yurubaba.com/2027/01/transferde-yeni-kural-yuzde-bes-hadi-pistte-bekliyor/"
+  },
+  "yayin": "2027-01-01T05:56:27+00:00",
+  "ses_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2027-01-01/hadi-vs-yuru-2027-01-01.mp3",
+  "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2027-01-01/hadi-vs-yuru-2027-01-01.mp4",
+  "boyut": 6458766,
+  "sure": 269
  }
 ]
