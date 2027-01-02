@@ -955,5 +955,20 @@
   "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2027-01-01/hadi-vs-yuru-2027-01-01.mp4",
   "boyut": 6458766,
   "sure": 269
+ },
+ {
+  "tarih": "2027-01-02",
+  "no": 65,
+  "baslik": "Richarlison indi, Yürü tablosunu düzeltti: İdman golü sayılır mı?",
+  "aciklama": "Richarlison Trabzon'da, imza töreni bugün. Hadi idman golünü sözünden saydı, Yürü yeni harcama limitleriyle kendi tablosunu düzeltti.",
+  "yazilar": {
+   "hadi": "https://hadibaba.com/2027/01/richarlison-imza-toreni-bugun-hadi-pistten-dondu/",
+   "yuru": "https://yurubaba.com/2027/01/harcama-limitleri-guncellendi-corum-dort-bucuk-kat/"
+  },
+  "yayin": "2027-01-02T05:51:26+00:00",
+  "ses_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2027-01-02/hadi-vs-yuru-2027-01-02.mp3",
+  "video_url": "https://github.com/sevketirtem/hadibaba/releases/download/podcast-2027-01-02/hadi-vs-yuru-2027-01-02.mp4",
+  "boyut": 6461901,
+  "sure": 269
  }
 ]
