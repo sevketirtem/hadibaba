@@ -1,0 +1,19 @@
+{
+  "tarih": "2027-01-02",
+  "mac": "Richarlison imza günü",
+  "mac_alt": "Ara transfer · Bugün 16.00",
+  "kanca": "İdman golü sayılır mı?",
+  "tablo": "Tahmin ligi: Hadi 25 · Yürü 33",
+  "mesajlar": [
+    {"kim": "hadi", "metin": "Silav hevalno! Richarlison hat Trabzonê, ez pir kêfxweş im baba!", "dil": "ku", "duygu": "sevinc"},
+    {"kim": "yuru", "metin": "Richarlison Trabzon'a geldi, çok sevindim dedi. Sesi hâlâ pistte kalmış baba."},
+    {"kim": "hadi", "metin": "İlk antrenmanında gol attı! Sözümün yarısı tamam, gerisini hallederiz baba!"},
+    {"kim": "yuru", "metin": "Antrenman golüne puan veren lig yok. 5 Ocak'ta görürüz baba."}
+  ],
+  "bitis_karti": {"baslik": "KİM HAKLI?", "hadi": "HADİ", "yuru": "YÜRÜ",
+                  "soru": "SEN KİMDEN YANASIN?", "alt": "Yoruma yaz",
+                  "hadi_soz": "Yaparız baba!", "yuru_soz": "Görürüz baba."},
+  "aciklama": "Richarlison Trabzon'da, imza töreni bugün 16.00'da. Hadi idman golünü sözünden saydı, Yürü saymadı. Sence idman golü sayılır mı?",
+  "yazilar": {"hadi": "https://hadibaba.com/2027/01/richarlison-imza-toreni-bugun-hadi-pistten-dondu/",
+              "yuru": "https://yurubaba.com/2027/01/harcama-limitleri-guncellendi-corum-dort-bucuk-kat/"}
+}
